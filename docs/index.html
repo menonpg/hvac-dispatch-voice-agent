@@ -50,6 +50,7 @@
 <nav>
   <span class="logo">🔥 Riley · AI Dispatch Agent</span>
   <a href="dashboard.html">Dashboard</a>
+  <a href="#contact">Request Demo</a>
 </nav>
 
 <section class="hero">
@@ -97,8 +98,56 @@
   </div>
 </section>
 
+<section class="feature" id="contact">
+  <div class="section-title">Want Riley answering your calls?</div>
+  <div class="section-sub">Tell us about your company — we'll set up a custom demo with your business name, service area, and real call flow.</div>
+  <form id="contactForm" style="max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:14px">
+    <input type="text" id="cf-name" placeholder="Your name" required style="padding:12px 16px;border-radius:8px;border:1px solid var(--bd);background:rgba(255,255,255,.04);color:var(--tx);font-size:.95em">
+    <input type="text" id="cf-company" placeholder="Company name" style="padding:12px 16px;border-radius:8px;border:1px solid var(--bd);background:rgba(255,255,255,.04);color:var(--tx);font-size:.95em">
+    <input type="email" id="cf-email" placeholder="Email" required style="padding:12px 16px;border-radius:8px;border:1px solid var(--bd);background:rgba(255,255,255,.04);color:var(--tx);font-size:.95em">
+    <input type="tel" id="cf-phone" placeholder="Phone (optional)" style="padding:12px 16px;border-radius:8px;border:1px solid var(--bd);background:rgba(255,255,255,.04);color:var(--tx);font-size:.95em">
+    <textarea id="cf-message" placeholder="Tell us about your dispatch/CRM setup, call volume, service area..." required rows="4" style="padding:12px 16px;border-radius:8px;border:1px solid var(--bd);background:rgba(255,255,255,.04);color:var(--tx);font-size:.95em;resize:vertical"></textarea>
+    <button type="submit" class="btn btn-pri" style="justify-content:center;cursor:pointer;border:none">Request a Demo</button>
+    <div id="cf-status" style="font-size:.85em;color:var(--tx2);text-align:center"></div>
+  </form>
+</section>
+
 <footer>
   Riley is a demo voice AI agent built by ThinkCreate.AI. Not affiliated with ServiceTitan, Housecall Pro, Jobber, or FieldEdge — names shown to illustrate integration compatibility.
 </footer>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const statusEl = document.getElementById('cf-status');
+  const btn = e.target.querySelector('button[type="submit"]');
+  btn.disabled = true;
+  statusEl.textContent = 'Sending...';
+  try {
+    const res = await fetch('https://hvac-contact.prahlad-menon.workers.dev', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        name: document.getElementById('cf-name').value,
+        company: document.getElementById('cf-company').value,
+        email: document.getElementById('cf-email').value,
+        phone: document.getElementById('cf-phone').value,
+        message: document.getElementById('cf-message').value,
+      }),
+    });
+    const data = await res.json();
+    if (data.success) {
+      statusEl.textContent = "Thanks! We'll be in touch shortly.";
+      e.target.reset();
+    } else {
+      statusEl.textContent = 'Something went wrong. Please try again.';
+      btn.disabled = false;
+    }
+  } catch (err) {
+    statusEl.textContent = 'Something went wrong. Please try again.';
+    btn.disabled = false;
+  }
+});
+</script>
 </body>
 </html>
