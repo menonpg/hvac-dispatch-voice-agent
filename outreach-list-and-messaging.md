@@ -40,7 +40,8 @@ I'll keep this short — I built an AI phone agent specifically for HVAC dispatc
 
 A few things that might matter to a shop your size:
 - **Works with what you already use** — ServiceTitan, Housecall Pro, Jobber, or no CRM at all (we have a built-in work-order tracker).
-- **Starts at $99/mo** — cheaper than almost any answering service, and it never puts a customer on hold.
+- **Live call dashboard** — every call auto-logged with transcript, work orders auto-sorted by urgency, emergencies flagged in real time so nothing slips through.
+- **Flexible pricing** — a flat monthly plan, or pay only $15 per booked job with no monthly fee at all.
 - **Live demo number you can call right now:** (972) 666-7107 — no sales pitch required, just call it and ask about a (fake) no-heat emergency to hear how it handles triage.
 
 Want to see it running on your actual number? Happy to set up a free trial week — no commitment.
@@ -58,11 +59,11 @@ ThinkCreate.AI · hvac.themenonlab.com
 
 Hi [First Name],
 
-Quick one — I built an AI voice agent (Riley) that picks up after-hours HVAC calls, figures out if it's an emergency, and either escalates to you immediately or books a normal appointment. Works with ServiceTitan/Housecall Pro/Jobber or standalone.
+Quick one — I built an AI voice agent (Riley) that picks up after-hours HVAC calls, figures out if it's an emergency, and either escalates to you immediately or books a normal appointment. Works with ServiceTitan/Housecall Pro/Jobber or standalone — and every call lands in a live dashboard with transcript + auto-sorted work orders, so nothing gets lost.
 
 You can call the live demo right now and test it: **(972) 666-7107**.
 
-Starts at $99/mo. If it's useful, I'd love to set it up on a trial for [Company]'s own number — no cost, no commitment, just see if it catches calls you'd otherwise miss.
+Starts with a flat monthly plan, or pay only $15 per booked job with no monthly fee. If it's useful, I'd love to set it up on a trial for [Company]'s own number — no cost, no commitment, just see if it catches calls you'd otherwise miss.
 
 Worth a quick call this week?
 
@@ -75,7 +76,7 @@ connect@thinkcreate.ai
 
 Use the site's contact form with this body text (name/email fields filled with Prahlad's info):
 
-> Hi — I built an AI phone agent (Riley) specifically for HVAC dispatch: answers calls 24/7, triages emergencies vs. routine, books into your CRM (ServiceTitan/Housecall Pro/Jobber) or a standalone tracker. Live demo number: (972) 666-7107 — call it anytime to hear it in action. Starting at $99/mo, free trial available. Would love 15 minutes to show you how it'd work on your number. — Prahlad, ThinkCreate.AI (connect@thinkcreate.ai)
+> Hi — I built an AI phone agent (Riley) specifically for HVAC dispatch: answers calls 24/7, triages emergencies vs. routine, books into your CRM (ServiceTitan/Housecall Pro/Jobber) or a standalone tracker, with a live dashboard showing every call, transcript, and auto-sorted work order. Live demo number: (972) 666-7107 — call it anytime to hear it in action. Flexible pricing (monthly plan or pay-per-booked-job), free trial available. Would love 15 minutes to show you how it'd work on your number. — Prahlad, ThinkCreate.AI (connect@thinkcreate.ai)
 
 ---
 
