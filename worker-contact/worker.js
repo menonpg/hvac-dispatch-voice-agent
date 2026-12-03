@@ -1,8 +1,9 @@
 // Riley HVAC Demo — Contact Form Worker
 // Sends inquiries from pi@themenonlab.com -> connect@thinkcreate.ai, reply-to = submitter's email
 
-const FROM_EMAIL = 'Riley Demo <pi@themenonlab.com>';
+const FROM_EMAIL = 'Riley Demo <hello@themenonlab.com>';
 const TO_EMAIL = 'connect@thinkcreate.ai';
+const REPLY_TO = 'connect@thinkcreate.ai';
 
 export default {
   async fetch(request, env, ctx) {
