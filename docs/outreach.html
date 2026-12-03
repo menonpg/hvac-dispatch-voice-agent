@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Riley — Outreach Tracker (Internal)</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<style>
+  :root{--pri:#ff7a1a;--navy:#0d1b2a;--navy2:#13273d;--tx:#fff;--tx2:rgba(255,255,255,.65);--bd:rgba(255,122,26,.25);--card:rgba(255,255,255,.06)}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:system-ui,-apple-system,sans-serif;background:linear-gradient(135deg,var(--navy),var(--navy2));color:var(--tx);min-height:100vh;line-height:1.6;padding:40px 20px}
+  .wrap{max-width:1000px;margin:0 auto}
+  h1{color:var(--pri);font-size:1.8em;margin-bottom:6px}
+  .sub{color:var(--tx2);margin-bottom:30px;font-size:.9em}
+  h2{color:var(--pri);margin:34px 0 14px;font-size:1.25em}
+  table{width:100%;border-collapse:collapse;margin-bottom:10px;font-size:.88em}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--bd)}
+  th{color:var(--tx2);text-transform:uppercase;font-size:.78em;letter-spacing:.5px}
+  tr:hover{background:var(--card)}
+  a{color:var(--pri)}
+  .tpl{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:20px;margin-bottom:18px;white-space:pre-wrap;font-size:.9em}
+  .tpl h3{color:var(--pri);margin-bottom:10px;font-size:1em}
+  .badge{display:inline-block;background:var(--card);border:1px solid var(--bd);color:var(--pri);font-size:.72em;padding:3px 10px;border-radius:999px;margin-bottom:4px}
+  .note{color:var(--tx2);font-size:.85em;font-style:italic;margin:10px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="badge">INTERNAL · NOT INDEXED</span>
+  <h1>Riley Outreach Tracker</h1>
+  <div class="sub">Prospect list + messaging templates for HVAC cold outreach. Last updated 2026-12-03. Not linked from the public site.</div>
+
+  <h2>Prospect List</h2>
+  <table>
+    <tr><th>Company</th><th>Location</th><th>Contact</th><th>Phone</th><th>Notes</th></tr>
+    <tr><td>Impact HVAC</td><td>Pittsburgh/Brentwood, PA</td><td>impacthvac1@gmail.com</td><td>(412) 297-1852</td><td>4.6-4.7★, ~90 reviews, small shop — Starter fit</td></tr>
+    <tr><td>Spurk HVAC, LLC</td><td>Warrendale/Pittsburgh, PA</td><td>info@spurkhvac.com</td><td>—</td><td>Two locations — Growth fit</td></tr>
+    <tr><td>The Pittsburgh HVAC</td><td>Pittsburgh, PA</td><td>thepittsburghhvac@gmail.com</td><td>(412) 307-5093</td><td>Owner Fred B. Sams, founded 2016</td></tr>
+    <tr><td>A+ HVAC and Plumbing LLC</td><td>Pittsburgh, PA</td><td>— (BBB only)</td><td>—</td><td>Owner David Hornyak</td></tr>
+    <tr><td>Good Luck Construction and HVAC LLC</td><td>Pittsburgh, PA</td><td>— (site form)</td><td>(412) 667-2580</td><td>glhvac-pgh.com</td></tr>
+    <tr><td>Sta So Cool HVAC</td><td>Sewickley, PA</td><td>— (masked)</td><td>—</td><td>stasocoolhvac.com/contact</td></tr>
+    <tr><td>Air Dynamics of Florida, LLC</td><td>Tampa, FL</td><td>airdynamicsfl@gmail.com</td><td>(813) 933-7733</td><td>Lic. CAC1819647</td></tr>
+    <tr><td>Premium Services (HVAC + A/C)</td><td>Clearwater, FL</td><td>hvacaparker@gmail.com</td><td>(727) 954-6470</td><td>premium-srvcs.com</td></tr>
+    <tr><td>Reliant Heating & Air Conditioning</td><td>Tampa/Clearwater, FL</td><td>— (contact form)</td><td>(727) 543-2134</td><td>CEO Travis Bathke — Growth/Pro fit</td></tr>
+    <tr><td>Dynamic Heating & Cooling, Inc.</td><td>Tampa Bay, FL</td><td>— (site form)</td><td>(813) 928-3646</td><td>dynamichvactampabay.com</td></tr>
+    <tr><td>3H AC</td><td>Tampa, FL</td><td>— (masked, try info@3hac.com)</td><td>—</td><td>3hac.com</td></tr>
+    <tr><td>Rolando's H.V.A.C. LLC</td><td>Tampa, FL</td><td>— (not found)</td><td>—</td><td>Owner Rolando Mojarrieta, 4.9★/1825 reviews — Pro fit</td></tr>
+  </table>
+  <div class="note">Apollo API key currently invalid — list can be 5-10x'd fast with a working key. Full research notes: outreach-list-and-messaging.md in repo.</div>
+
+  <h2>Messaging Templates</h2>
+
+  <div class="tpl">
+    <h3>Template A — Cold email, benefit-led</h3>
+Subject: Never miss an after-hours HVAC call again — [Company]
+
+Hi [First Name],
+
+I'll keep this short — I built an AI phone agent specifically for HVAC dispatch, and I think it could save [Company] real money on missed calls.
+
+Riley answers your business line 24/7, triages the call (emergency vs. routine), books the work order straight into your dispatch system, and texts you a summary — all without you or your team picking up the phone. It's not a generic answering service script; it's built around actual HVAC triage (gas smell, no heat in freezing weather, CO alarms) so it knows when to escalate immediately vs. schedule a normal appointment.
+
+A few things that might matter to a shop your size:
+- Works with what you already use — ServiceTitan, Housecall Pro, Jobber, or no CRM at all.
+- Starts at $99/mo — cheaper than almost any answering service, never puts a customer on hold.
+- Live demo number you can call right now: (972) 666-7107.
+
+Want to see it running on your actual number? Happy to set up a free trial week — no commitment.
+
+Best,
+Prahlad Menon
+ThinkCreate.AI · hvac.themenonlab.com
+connect@thinkcreate.ai
+  </div>
+
+  <div class="tpl">
+    <h3>Template B — Short/direct</h3>
+Subject: Quick idea for after-hours calls at [Company]
+
+Hi [First Name],
+
+Quick one — I built an AI voice agent (Riley) that picks up after-hours HVAC calls, figures out if it's an emergency, and either escalates to you immediately or books a normal appointment. Works with ServiceTitan/Housecall Pro/Jobber or standalone.
+
+You can call the live demo right now and test it: (972) 666-7107.
+
+Starts at $99/mo. If it's useful, I'd love to set it up on a trial for [Company]'s own number — no cost, no commitment.
+
+Worth a quick call this week?
+
+Prahlad
+connect@thinkcreate.ai
+  </div>
+
+  <div class="tpl">
+    <h3>Template C — Contact-form submission (for form-only sites)</h3>
+Hi — I built an AI phone agent (Riley) specifically for HVAC dispatch: answers calls 24/7, triages emergencies vs. routine, books into your CRM (ServiceTitan/Housecall Pro/Jobber) or a standalone tracker. Live demo number: (972) 666-7107 — call it anytime to hear it in action. Starting at $99/mo, free trial available. Would love 15 minutes to show you how it'd work on your number. — Prahlad, ThinkCreate.AI (connect@thinkcreate.ai)
+  </div>
+
+  <h2>Approach Notes</h2>
+  <ul style="margin-left:20px;color:var(--tx2);font-size:.9em;line-height:2">
+    <li>Lead with the live demo number — strongest proof point, lets prospects self-verify.</li>
+    <li>Price-anchor early ($99/mo) to disarm cost objections.</li>
+    <li>Frame as "never miss a call," not "replace your receptionist" — avoid AI-hype framing.</li>
+    <li>Small shops → Template A/B. Established/multi-location → mention multi-location support (Pro tier).</li>
+    <li><strong>Get sign-off before sending any email to a third party.</strong></li>
+  </ul>
+</div>
+</body>
+</html>
