@@ -31,13 +31,13 @@ Average HVAC call: ~3-4 min. A $697-$1,200/mo plan with ~2,000 min included stil
 
 | Tier | Price | Included minutes | Overage | Target customer |
 |---|---|---|---|---|
-| **Starter** | $297/mo | 400 min (~100-130 calls) | $0.60/min | 1-3 truck solo/small shops replacing a basic answering service |
+| **Starter** | $498/mo | 400 min (~100-130 calls) | $0.60/min | 1-3 truck solo/small shops replacing a basic answering service |
 | **Growth** | $597/mo | 1,200 min (~300-400 calls) | $0.50/min | 4-10 truck shops, single location |
 | **Pro** | $997/mo | 3,000 min (~750-1,000 calls) | $0.40/min | Multi-location or high call volume (10+ trucks) |
 | **CRM Integration** | +$250 one-time setup | — | — | ServiceTitan/Housecall Pro/Jobber live adapter wiring |
 
 Margin check (Core plan hosting, $29/mo + $0.049/min model cost):
-- Starter: 400×$0.049+$29 = $48.60 cost → $297 price = **~84% gross margin**
+- Starter: 400×$0.049+$29 = $48.60 cost → $498 price = **~84% gross margin**
 - Growth: 1,200×$0.049+$29 = $87.80 cost → $597 price = **~85% gross margin**
 - Pro: 3,000×$0.049+$29 = $176 cost → $997 price = **~82% gross margin**
 
