@@ -41,7 +41,7 @@ I'll keep this short — I built an AI phone agent specifically for HVAC dispatc
 A few things that might matter to a shop your size:
 - **Works with what you already use** — ServiceTitan, Housecall Pro, Jobber, or no CRM at all (we have a built-in work-order tracker).
 - **Live call dashboard** — every call auto-logged with transcript, work orders auto-sorted by urgency, emergencies flagged in real time so nothing slips through.
-- **Flexible pricing** — a flat monthly plan, or pay only $15 per booked job with no monthly fee at all.
+- **Flexible pricing** — flat monthly plans starting at $498/mo that auto-upgrade if you outgrow them (no renegotiating, no surprise shutoffs — like Starlink's data tiers), or pay only $15 per booked job with no monthly fee at all.
 - **Live demo number you can call right now:** (972) 666-7107 — no sales pitch required, just call it and ask about a (fake) no-heat emergency to hear how it handles triage.
 
 Want to see it running on your actual number? Happy to set up a free trial week — no commitment.
@@ -63,7 +63,7 @@ Quick one — I built an AI voice agent (Riley) that picks up after-hours HVAC c
 
 You can call the live demo right now and test it: **(972) 666-7107**.
 
-Starts with a flat monthly plan, or pay only $15 per booked job with no monthly fee. If it's useful, I'd love to set it up on a trial for [Company]'s own number — no cost, no commitment, just see if it catches calls you'd otherwise miss.
+Starts with a flat monthly plan (from $498/mo, auto-upgrades if you outgrow a tier — no surprise bills), or pay only $15 per booked job with no monthly fee. If it's useful, I'd love to set it up on a trial for [Company]'s own number — no cost, no commitment, just see if it catches calls you'd otherwise miss.
 
 Worth a quick call this week?
 
@@ -76,13 +76,13 @@ connect@thinkcreate.ai
 
 Use the site's contact form with this body text (name/email fields filled with Prahlad's info):
 
-> Hi — I built an AI phone agent (Riley) specifically for HVAC dispatch: answers calls 24/7, triages emergencies vs. routine, books into your CRM (ServiceTitan/Housecall Pro/Jobber) or a standalone tracker, with a live dashboard showing every call, transcript, and auto-sorted work order. Live demo number: (972) 666-7107 — call it anytime to hear it in action. Flexible pricing (monthly plan or pay-per-booked-job), free trial available. Would love 15 minutes to show you how it'd work on your number. — Prahlad, ThinkCreate.AI (connect@thinkcreate.ai)
+> Hi — I built an AI phone agent (Riley) specifically for HVAC dispatch: answers calls 24/7, triages emergencies vs. routine, books into your CRM (ServiceTitan/Housecall Pro/Jobber) or a standalone tracker, with a live dashboard showing every call, transcript, and auto-sorted work order. Live demo number: (972) 666-7107 — call it anytime to hear it in action. Flexible pricing (monthly plans from $498/mo that auto-upgrade as you grow, or pay-per-booked-job), free trial available. Would love 15 minutes to show you how it'd work on your number. — Prahlad, ThinkCreate.AI (connect@thinkcreate.ai)
 
 ---
 
 ## Notes on approach
 - **Lead with the live demo number** — (972) 666-7107 is the single strongest proof point. Every email/form should include it so prospects can self-verify before ever talking to a human.
-- **Price anchor early** — "$99/mo" disarms the "how much is this going to cost me" hesitation immediately, and compares favorably to hiring part-time phone coverage.
+- **Price anchor early** — "plans from $498/mo, auto-upgrades as you grow" disarms the "how much is this going to cost me" hesitation immediately, and compares favorably to hiring part-time phone coverage or a live answering service ($250-$1,200/mo for far less capability).
 - **Don't oversell the AI angle** — frame as "never miss a call" / "catches after-hours emergencies," not "replace your receptionist." HVAC owners are wary of AI hype; frame it as insurance against lost jobs.
 - **Small shops (Impact HVAC, Good Luck, A+ HVAC):** Template A/B, emphasize cost savings + simplicity.
 - **Established/multi-location shops (Spurk HVAC, Reliant, Rolando's):** could mention multi-location/franchise support (one platform, multiple numbers) since PRICING-ANALYSIS.md's Pro tier targets this.
